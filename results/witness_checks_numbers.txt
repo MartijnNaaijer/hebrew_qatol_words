@@ -1,0 +1,121 @@
+Produced by src/make_paper_figs_witnesses.py (checks added 9 Dec 2026). Do not edit.
+
+A1. Implicational scale inside each vowel-origin class (four groups, step 2's
+    construction and null: shuffle each witness among its own lexemes, 2,000x, seed 11)
+    orig        a_shift  : 41 lexemes, 106 cells, 2 errors, CR 0.981, null mean 0.942, null >= CR in 75/2000 (p = 0.038)
+    orig        u_short  : 18 lexemes, 34 cells, 0 errors, CR 1.000, null mean 0.929, null >= CR in 57/2000 (p = 0.029)
+    orig        uncertain: 11 lexemes, 26 cells, 0 errors, CR 1.000, null mean 0.928, null >= CR in 129/2000 (p = 0.065)
+    orig_strict a_shift  : 14 lexemes, 48 cells, 1 errors, CR 0.979, null mean 0.919, null >= CR in 50/2000 (p = 0.025)
+    orig_strict u_short  : 14 lexemes, 27 cells, 0 errors, CR 1.000, null mean 0.941, null >= CR in 211/2000 (p = 0.106)
+
+A2. Paired MT -> witness, by vowel origin (reviewed coding)
+                 pairs  added  dropped   MT  witness
+grp   orig                                          
+QSP   a_shift      393     75        1 0.80     0.98
+      u_short       38      8        0 0.61     0.82
+      uncertain     14      1        0 0.79     0.86
+SP    a_shift      765    103       15 0.38     0.50
+      u_short       70     28        1 0.11     0.50
+      uncertain    126     16        3 0.71     0.82
+other a_shift      365     33       21 0.66     0.69
+      u_short       34      2        2 0.50     0.50
+      uncertain     43      3        1 0.74     0.79
+    *u words in the pairs, per word (pairs, MT rate, witness rate):
+                pairs  added  dropped   MT  witness
+grp   translit                                     
+QSP   mātôq         2      0        0 1.00     1.00
+      māʿôz         9      3        0 0.67     1.00
+      qārôb        12      1        0 0.92     1.00
+      qāṭōn         6      0        0 0.00     0.00
+      ʾādōm         1      1        0 0.00     1.00
+      ʾāmōṣ         1      1        0 0.00     1.00
+      ʿānōg         1      1        0 0.00     1.00
+      ʿāqōb         1      0        0 0.00     0.00
+      ʿārôm         5      1        0 0.80     1.00
+SP    bārōd         2      2        0 0.00     1.00
+      nāqōd         9      9        0 0.00     1.00
+      qārôb        17      9        0 0.41     0.94
+      qāṭōn        17      0        0 0.00     0.00
+      šāḥōr         2      0        0 0.00     0.00
+      ʾādōm         2      0        0 0.00     0.00
+      ʿābôt         1      1        0 0.00     1.00
+      ʿāmōq         7      0        0 0.00     0.00
+      ʿānōg         2      0        0 0.00     0.00
+      ʿāqōd         7      7        0 0.00     1.00
+      ʿārôm         1      0        1 1.00     0.00
+      ṣāhōb         3      0        0 0.00     0.00
+other mātôq         1      0        0 1.00     1.00
+      māʿôz         5      0        0 0.80     0.80
+      qārôb        11      0        0 0.82     0.82
+      qāṭōn         9      1        0 0.00     0.11
+      ʾādōm         1      0        0 0.00     0.00
+      ʿāgōl         1      0        0 0.00     0.00
+      ʿānōg         1      0        0 0.00     0.00
+      ʿāqōb         1      0        0 0.00     0.00
+      ʿārôm         4      1        2 0.75     0.50
+
+B. One-directionality counted by word and by scroll, not by token
+   (a word / scroll counts once: net up if added > dropped; exact sign test)
+   QSP   lexemes : net up 17, net down 0, tied 0; sign test p = 1.5e-05
+   QSP   scrolls : net up 19, net down 0, tied 0; sign test p = 3.8e-06
+   SP    lexemes : net up 21, net down 3, tied 0; sign test p = 0.00028
+   other lexemes : net up 10, net down 8, tied 2; sign test p = 0.81
+   other scrolls : net up 21, net down 11, tied 0; sign test p = 0.11
+   other scrolls leaning defective: 1Q8 1:6, 4Q10 0:1, 4Q112 0:1, 4Q2 0:1, 4Q52 0:1, 4Q54 0:1, 4Q55 0:1, 4Q58 0:3, 4Q60 0:4, 4Q62 0:1, 4Q85 0:1
+   QSP without 1QIsa-a: 105 pairs, 35 added vs 0 dropped, 24 scrolls
+
+C. Freedman's three early MSS and Tov's pre-Samaritan texts (all a-o tokens)
+   4Q17 4QExod-Lev f (Freedman's Ex(f); pre-Samaritan, Tov 2012, 108): 1 tokens, 1 full
+      Exodus 40:22  ṣāpôn    YPWN       full      (MT defective)
+   4Q52 4QSam b: 6 tokens, 3 full
+      1_Samuel 20:26  ṭāhōr    VHR        defective (MT full)
+      1_Samuel 20:27  māqôm    MQWM       full      (MT full)
+      1_Samuel 20:35  qāṭōn    QVN        defective (MT defective)
+      1_Samuel 20:37  māqôm    MQWM       full      (MT full)
+      1_Samuel 20:41  šālōš    CLC        defective (MT defective)
+      1_Samuel 21:3  māqôm    MQWM       full      (MT full)
+   4Q70 4QJer a: 6 tokens, 3 full
+      Jeremiah 17:9  ʿāqōb    <QB        defective (MT defective)
+      Jeremiah 18:18  lāšôn    LCWN       full      (MT full)
+      Jeremiah 18:23  ʿāwōn    <WNM       defective (MT defective)
+      Jeremiah 8:10  qāṭōn    QVN        defective (MT defective)
+      Jeremiah 8:10  gādôl    GDWL       full      (MT full)
+      Jeremiah 9:10  māʿôn    M<WN       full      (MT full)
+   4Q22 4QpaleoExod m (pre-Samaritan): 15 tokens, 11 full
+      Exodus 10:22  šālōš    CLCT       defective (MT defective)
+      Exodus 10:23  šālōš    CLCT       defective (MT defective)
+      Exodus 16:7  kābôd    KBWD       full      (MT full)
+      Exodus 18:22  qāṭōn    QVN        defective (MT defective)
+      Exodus 18:7  šālôm    CLWM       full      (MT full)
+      Exodus 21:6  ʾādôn    >DWNW      full      (MT defective)
+      Exodus 25:24  ṭāhōr    VHWR       full      (MT full)
+      Exodus 27:11  ṣāpôn    YPWN       full      (MT full)
+      Exodus 27:14  šālōš    CLCH       defective (MT defective)
+      Exodus 28:43  ʿāwōn    <WWN       full      (MT defective)
+      Exodus 29:31  qādôš    QDWC       full      (MT defective)
+      Exodus 32:10  gādôl    GDWL       full      (MT full)
+      Exodus 32:30  gādôl    GDWLH      full      (MT defective)
+      Exodus 7:4  gādôl    GDWLJM     full      (MT defective)
+      Exodus 8:20  ʿārōb    <RWB       full      (MT defective)
+   4Q27 4QNum b (pre-Samaritan; on the QSP list): 10 tokens, 10 full
+      Numbers 12:4  šālōš    CLWCTKM    full      (MT defective)
+      Numbers 16:3  qādôš    QDWCJM     full      (MT defective)
+      Numbers 16:5  qādôš    QDWC       full      (MT full)
+      Numbers 18:31  māqôm    MQWM       full      (MT full)
+      Numbers 20:29  šālōš    CLWCJM     full      (MT defective)
+      Numbers 22:13  ʾādôn    >DWNJKMH   full      (unpaired)
+      Numbers 22:32  ʾātôn    >TWNKH     full      (MT defective)
+      Numbers 22:33  ʾātôn    >TWN       full      (MT full)
+      Numbers 25:18  ʾāḥôt    >XWTM      full      (MT defective)
+      Numbers 31:44  šālōš    CLWCJM     full      (MT defective)
+   4Q158 4QRP a (pre-Samaritan; QSP list): no a-o tokens
+   4Q364 4QRP b (pre-Samaritan; QSP list): no a-o tokens
+
+D. Maters in the qamets slot (excluded from the base): where they are
+   1Qisaa  Isaiah 1:17  JTWM/  J>TWM    mater >
+   1Qisaa  Isaiah 1:23  JTWM/  J>TWM    mater >
+   1Qisaa  Isaiah 19:10  CTT/   CWTTJH   mater W
+   1Qisaa  Isaiah 57:15  QDWC/  QWDC     mater W
+   4Q56    Isaiah 19:10  CTT/   CWTTJH   mater W
+   4Q70    Jeremiah 22:3  <CWQ/  <WCWQ    mater W
+   SP      Genesis 49:11  >TWN/  >JTNW    mater J

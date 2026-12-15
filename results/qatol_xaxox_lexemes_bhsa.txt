@@ -1,0 +1,231 @@
+BHSA (2021) nouns and adjectives with the qatol pattern  x-a-x-o-x
+i.e. vocalized lexeme = C + qamets + C + holem (holem-waw or holem-haser) + C
+Model words: G.@DOWL gadol 'great'  /  Q@VON qaton 'small'
+
+Text-Fabric query on lex nodes of corpus BHSA 2021:
+    lex sp=subs|adjv voc_lex~^[>BGDHWZXVJKLMNS<PYQRCFT]\.?@[>BGDHWZXVJKLMNS<PYQRCFT]OW?[>BGDHWZXVJKLMNS<PYQRCFT]$
+
+Transcription: ETCBC. Consonants > B G D H W Z X V J K L M N S < P Y Q R C F T;
+               '@' = qamets, 'O' = holem, 'OW' = holem + waw (mater), '.' = dagesh.
+A dagesh on the first radical (lene) is allowed; a dagesh on the second radical
+(qattol) is excluded -- as it happens, BHSA has no such lexeme, nor any with
+patah instead of qamets, so the 102 below are the complete set for this shape.
+'orth' reflects the BHSA citation form of the lexeme (voc_lex), not the spelling
+of individual attestations, which is exactly what varies.
+
+TOTAL: 102 lexemes  (73 subs, 29 adjv | 78 plene, 24 defective)
+
+====================================================================================================
+lex_etcbc   voc_lex_etcbc  hebrew    sp    orth       freq_lex gloss
+====================================================================================================
+CLC/        C@LOC          שָׁלֹשׁ       subs  defective  602      three
+GDWL/       G.@DOWL        גָּדֹול      adjv  plene      526      great
+MQWM/       M@QOWM         מָקֹום      subs  plene      401      place
+>DWN/       >@DOWN         אָדֹון      subs  plene      335      lord
+CLWM/       C@LOWM         שָׁלֹום      subs  plene      237      peace
+<WN/        <@WON          עָוֹן       subs  defective  231      sin
+KBWD/       K.@BOWD        כָּבֹוד      subs  plene      200      weight
+YPWN/       Y@POWN         צָפֹון      subs  plene      152      north
+LCWN/       L@COWN         לָשֹׁון      subs  plene      117      tongue
+QDWC/       Q@DOWC         קָדֹושׁ      adjv  plene      116      holy
+>XWT/       >@XOWT         אָחֹות      subs  plene      114      sister
+VHR/        V@HOR          טָהֹר       adjv  defective  96       pure
+RXWQ/       R@XOWQ         רָחֹוק      adjv  plene      85       remote
+HMWN/       H@MOWN         הָמֹון      subs  plene      84       commotion
+QRWB/       Q@ROWB         קָרֹוב      adjv  plene      76       near
+RYWN/       R@YOWN         רָצֹון      subs  plene      56       pleasure
+MRWM/       M@ROWM         מָרֹום      subs  plene      54       high place
+QVN/        Q@VON          קָטֹן       adjv  defective  54       small
+G>WN/       G.@>OWN        גָּאֹון      subs  plene      49       height
+JTWM/       J@TOWM         יָתֹום      subs  plene      42       orphan
+>XWR/       >@XOWR         אָחֹור      subs  plene      41       back(wards)
+XRWN/       X@ROWN         חָרֹון      subs  plene      41       anger
+M<WZ/       M@<OWZ         מָעֹוז      subs  plene      35       fort
+XZWN/       X@ZOWN         חָזֹון      subs  plene      35       vision
+>TWN/       >@TOWN         אָתֹון      subs  plene      34       she-ass
+MYWR=/      M@YOWR         מָצֹור      subs  plene      24       siege
+MBW>/       M@BOW>         מָבֹוא      subs  plene      23       entrance
+FFWN/       F@FOWN         שָׂשֹׂון      subs  plene      22       rejoicing
+M<WN/       M@<OWN         מָעֹון      subs  plene      19       dwelling
+M>WR/       M@>OWR         מָאֹור      subs  plene      19       lamp
+MQWR/       M@QOWR         מָקֹור      subs  plene      18       well
+<MQ=/       <@MOQ          עָמֹק       adjv  defective  17       deep
+C>WN/       C@>OWN         שָׁאֹון      subs  plene      17       roar
+DRWM/       D.@ROWM        דָּרֹום      subs  plene      17       south
+MFWF/       M@FOWF         מָשֹׂושׂ      subs  plene      17       joy
+MKWN/       M@KOWN         מָכֹון      subs  plene      17       site
+QLWN/       Q@LOWN         קָלֹון      subs  plene      17       dishonour
+<FWR/       <@FOWR         עָשֹׂור      subs  plene      16       a ten
+<RWM/       <@ROWM         עָרֹום      adjv  plene      16       naked
+JGWN/       J@GOWN         יָגֹון      subs  plene      14       grief
+MDWN/       M@DOWN         מָדֹון      subs  plene      13       contention
+MTWQ/       M@TOWQ         מָתֹוק      adjv  plene      12       sweet
+XMWT/       X@MOWT         חָמֹות      subs  plene      11       mother-in-law
+ZDWN/       Z@DOWN         זָדֹון      subs  plene      11       insolence
+<RB=/       <@ROB          עָרֹב       subs  defective  9        swarm
+>DM=/       >@DOM          אָדֹם       adjv  defective  9        red
+NQD=/       N@QOD          נָקֹד       adjv  defective  9        speckled
+GRWN/       G.@ROWN        גָּרֹון      subs  plene      8        throat
+MGWR/       M@GOWR         מָגֹור      subs  plene      8        horror
+MLWN/       M@LOWN         מָלֹון      subs  plene      8        sleeping place
+MNWS/       M@NOWS         מָנֹוס      subs  plene      8        refuge
+<QD/        <@QOD          עָקֹד       adjv  defective  7        twisted
+<GL=/       <@GOL          עָגֹל       adjv  defective  6        round
+CXR=/       C@XOR          שָׁחֹר       adjv  defective  6        black
+MXWL/       M@XOWL         מָחֹול      subs  plene      6        round dance
+MYWQ/       M@YOWQ         מָצֹוק      subs  plene      6        stress
+>SWN/       >@SOWN         אָסֹון      subs  plene      5        accident
+MRR/        M@ROR          מָרֹר       adjv  defective  5        bitter
+<BWT/       <@BOWT         עָבֹות      adjv  plene      4        branchy
+BRD=/       B.@ROD         בָּרֹד       adjv  defective  4        speckled
+MNWR/       M@NOWR         מָנֹור      subs  plene      4        weaver's beam
+MYWD/       M@YOWD         מָצֹוד      subs  plene      4        net
+<NG/        <@NOG          עָנֹג       adjv  defective  3        dainty
+<QB==/      <@QOB          עָקֹב       subs  defective  3        something knobby
+>JM/        >@JOM          אָיֹם       adjv  defective  3        frightful
+>SP=/       >@SOP          אָסֹף       subs  defective  3        store
+LYWN/       L@YOWN         לָצֹון      subs  plene      3        boasting
+MZWR/       M@ZOWR         מָזֹור      subs  plene      3        ulcer
+RZWN/       R@ZOWN         רָזֹון      subs  plene      3        emaciation
+YHB/        Y@HOB          צָהֹב       adjv  defective  3        gleaming
+>MWN=/      >@MOWN         אָמֹון      subs  plene      2        fondling
+>MY=/       >@MOY          אָמֹץ       adjv  defective  2        piebald
+BGWD/       B.@GOWD        בָּגֹוד      adjv  plene      2        treacherous
+FRQ=/       F@ROQ          שָׂרֹק       adjv  defective  2        bright red
+GXWN/       G.@XOWN        גָּחֹון      subs  plene      2        belly
+JGWR/       J@GOWR         יָגֹור      adjv  plene      2        fearing
+M<WG/       M@<OWG         מָעֹוג      subs  plene      2        venue
+MCWV/       M@COWV         מָשֹׁוט      subs  plene      2        oar
+MZWN/       M@ZOWN         מָזֹון      subs  plene      2        food
+MZWN/       M@ZOWN         מָזֹון      subs  plene      2        food
+XSN/        X@SON          חָסֹן       adjv  defective  2        strong
+YJWN/       Y@JOWN         צָיֹון      subs  plene      2        waterless country
+<CWQ/       <@COWQ         עָשֹׁוק      subs  plene      1        oppressor
+<CWT/       <@COWT         עָשֹׁות      adjv  plene      1        wrought
+<RWD/       <@ROWD         עָרֹוד      subs  plene      1        wild ass
+BXWN/       B.@XOWN        בָּחֹון      subs  plene      1        examiner
+C>WN=/      C@>OWN         שָׁאֹון      subs  plene      1        waste
+CTT/        C@TOT          שָׁתֹת       subs  defective  1        <uncertain>
+JQWV/       J@QOWV         יָקֹוט      subs  plene      1        <uncertain>
+JRWQ/       J@ROWQ         יָרֹוק      subs  plene      1        green plants
+KRWZ/       K.@ROWZ        כָּרֹוז      subs  plene      1        herald
+M<WR/       M@<OWR         מָעֹור      subs  plene      1        nakedness
+MNWD/       M@NOWD         מָנֹוד      subs  plene      1        head-shaking
+MNWN/       M@NOWN         מָנֹון      subs  plene      1        <uncertain>
+MXWZ/       M@XOWZ         מָחֹוז      subs  plene      1        shipyard
+MZWR=/      M@ZOWR         מָזֹור      subs  plene      1        <uncertain>
+NKWN/       N@KOWN         נָכֹון      subs  plene      1        push
+RVB/        R@VOB          רָטֹב       adjv  defective  1        sapful
+RZWN=/      R@ZOWN         רָזֹון      subs  plene      1        <official>
+XGWR/       X@GOWR         חָגֹור      adjv  plene      1        girded
+XMWY=/      X@MOWY         חָמֹוץ      subs  plene      1        oppressor
+YXR/        Y@XOR          צָחֹר       adjv  defective  1        yellowish red
+====================================================================================================
+
+Note: 2 of the 102 are Aramaic lexemes (KRWZ/ 'herald', Dan 3; MZWN/ 'food', Dan 4);
+      the other 100 are Hebrew. Homograph lexemes are distinguished by the ETCBC
+      disambiguation signs '=' and '=='; '/' marks a nominal lexeme.
+
+Plain lexeme list (ETCBC), alphabetical:
+
+<BWT/
+<CWQ/
+<CWT/
+<FWR/
+<GL=/
+<MQ=/
+<NG/
+<QB==/
+<QD/
+<RB=/
+<RWD/
+<RWM/
+<WN/
+>DM=/
+>DWN/
+>JM/
+>MWN=/
+>MY=/
+>SP=/
+>SWN/
+>TWN/
+>XWR/
+>XWT/
+BGWD/
+BRD=/
+BXWN/
+C>WN/
+C>WN=/
+CLC/
+CLWM/
+CTT/
+CXR=/
+DRWM/
+FFWN/
+FRQ=/
+G>WN/
+GDWL/
+GRWN/
+GXWN/
+HMWN/
+JGWN/
+JGWR/
+JQWV/
+JRWQ/
+JTWM/
+KBWD/
+KRWZ/
+LCWN/
+LYWN/
+M<WG/
+M<WN/
+M<WR/
+M<WZ/
+M>WR/
+MBW>/
+MCWV/
+MDWN/
+MFWF/
+MGWR/
+MKWN/
+MLWN/
+MNWD/
+MNWN/
+MNWR/
+MNWS/
+MQWM/
+MQWR/
+MRR/
+MRWM/
+MTWQ/
+MXWL/
+MXWZ/
+MYWD/
+MYWQ/
+MYWR=/
+MZWN/
+MZWR/
+MZWR=/
+NKWN/
+NQD=/
+QDWC/
+QLWN/
+QRWB/
+QVN/
+RVB/
+RXWQ/
+RYWN/
+RZWN/
+RZWN=/
+VHR/
+XGWR/
+XMWT/
+XMWY=/
+XRWN/
+XSN/
+XZWN/
+YHB/
+YJWN/
+YPWN/
+YXR/
+ZDWN/

@@ -1,0 +1,424 @@
+<title>One Lexeme at a Time</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+
+<style>
+:root{
+  --ground:#eef0f2; --plate:#fcfcfb; --mat:#e3e7ea;
+  --ink:#14181d; --ink-2:#4a545e; --ink-3:#6f7a84;
+  --rule:#d2d8dd; --accent:#1f4e79; --accent-soft:#e5ecf3;
+  --serif:"Spectral",Georgia,"Times New Roman",serif;
+  --sans:"IBM Plex Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,"SFMono-Regular",Consolas,monospace;
+  --measure:66ch;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --ground:#15181b; --plate:#fcfcfb; --mat:#22272b;
+    --ink:#e9ecee; --ink-2:#a8b2ba; --ink-3:#818c95;
+    --rule:#2c3238; --accent:#8fb8dd; --accent-soft:#1d2830;
+  }
+}
+:root[data-theme="dark"]{
+  --ground:#15181b; --plate:#fcfcfb; --mat:#22272b;
+  --ink:#e9ecee; --ink-2:#a8b2ba; --ink-3:#818c95;
+  --rule:#2c3238; --accent:#8fb8dd; --accent-soft:#1d2830;
+}
+
+*{box-sizing:border-box}
+body{
+  background:var(--ground); color:var(--ink);
+  font-family:var(--sans); font-size:16px; line-height:1.6;
+  margin:0; padding:0 clamp(16px,5vw,56px) 96px;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:920px;margin:0 auto}
+
+/* ---- masthead ---- */
+header{padding:clamp(48px,9vw,96px) 0 0;border-bottom:1px solid var(--rule);margin-bottom:56px}
+.eyebrow{
+  font-family:var(--mono); font-size:11.5px; letter-spacing:.13em;
+  text-transform:uppercase; color:var(--ink-3); margin:0 0 22px;
+}
+h1{
+  font-family:var(--serif); font-weight:600; font-size:clamp(34px,6.2vw,58px);
+  line-height:1.06; letter-spacing:-.015em; margin:0 0 8px; text-wrap:balance;
+}
+.deck{
+  font-family:var(--serif); font-style:italic; font-weight:400;
+  font-size:clamp(18px,2.6vw,23px); line-height:1.42; color:var(--ink-2);
+  margin:0 0 30px; max-width:34ch;
+}
+.standfirst{max-width:var(--measure);margin:0 0 38px;color:var(--ink-2)}
+.standfirst strong{color:var(--ink);font-weight:600}
+.material{
+  border-top:1px solid var(--rule); border-bottom:1px solid var(--rule);
+  padding:26px 0; margin:0 0 34px;
+  display:grid; gap:26px clamp(20px,4vw,48px);
+  grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);
+}
+.material h2{
+  font-family:var(--mono); font-size:11.5px; font-weight:500; letter-spacing:.13em;
+  text-transform:uppercase; color:var(--ink-3); margin:0 0 12px;
+}
+.material p{margin:0 0 10px; color:var(--ink-2); font-size:15px}
+.material p:last-child{margin-bottom:0}
+.material .word{font-family:var(--serif); font-style:italic; color:var(--ink)}
+.figs{display:grid; gap:12px 18px; grid-template-columns:repeat(2,minmax(0,1fr));
+      align-content:start}
+.figs div{display:flex; flex-direction:column; gap:2px}
+.figs dt{
+  font-size:12.5px; color:var(--ink-3); line-height:1.32; order:2;
+}
+.figs dd{
+  margin:0; font-family:var(--mono); font-variant-numeric:tabular-nums;
+  font-size:20px; font-weight:500; color:var(--ink); line-height:1.1; order:1;
+}
+@media (max-width:700px){
+  .material{grid-template-columns:1fr; gap:22px}
+}
+.meta{
+  display:flex;flex-wrap:wrap;gap:8px 26px;font-family:var(--mono);
+  font-size:11.5px;letter-spacing:.05em;color:var(--ink-3);
+  padding-bottom:30px;
+}
+
+/* ---- plates ---- */
+.plates{display:flex;flex-direction:column;gap:64px}
+figure{margin:0;display:grid;grid-template-columns:52px minmax(0,1fr);gap:0 20px}
+.num{
+  font-family:var(--mono);font-size:12px;font-weight:500;letter-spacing:.06em;
+  color:var(--accent);padding-top:5px;
+}
+.head{grid-column:2}
+.head h2{
+  font-family:var(--serif);font-weight:600;font-size:clamp(20px,2.9vw,25px);
+  line-height:1.22;letter-spacing:-.01em;margin:0 0 6px;text-wrap:balance;
+}
+.shows{margin:0 0 18px;color:var(--ink-2);font-size:15px;max-width:var(--measure)}
+.mat{
+  grid-column:2;background:var(--mat);border:1px solid var(--rule);
+  border-radius:2px;padding:clamp(10px,2vw,20px);overflow-x:auto;
+}
+.mat img{display:block;width:100%;height:auto;background:var(--plate);border-radius:1px}
+.why{grid-column:2;margin:18px 0 0;max-width:var(--measure)}
+.why p{margin:0 0 10px}
+.why p:last-child{margin-bottom:0}
+.tag{
+  display:inline-block;font-family:var(--mono);font-size:10.5px;letter-spacing:.11em;
+  text-transform:uppercase;color:var(--accent);background:var(--accent-soft);
+  padding:3px 8px;border-radius:2px;margin-bottom:9px;
+}
+.caveat{
+  border-left:2px solid var(--rule);padding-left:14px;margin-top:14px;
+  color:var(--ink-3);font-size:14.5px;
+}
+b,strong{font-weight:600;color:var(--ink)}
+.n{font-family:var(--mono);font-variant-numeric:tabular-nums;font-size:.94em}
+
+/* ---- closing ---- */
+.close{margin-top:80px;padding-top:34px;border-top:1px solid var(--rule)}
+.close h2{
+  font-family:var(--serif);font-weight:600;font-size:24px;margin:0 0 16px;
+}
+.close ul{max-width:var(--measure);margin:0;padding-left:20px;color:var(--ink-2)}
+.close li{margin-bottom:9px}
+.colophon{
+  margin-top:40px;font-family:var(--mono);font-size:11.5px;line-height:1.75;
+  color:var(--ink-3);max-width:var(--measure);
+}
+@media (max-width:620px){
+  figure{grid-template-columns:1fr;gap:0}
+  .num{padding-top:0;margin-bottom:6px}
+  .head,.mat,.why{grid-column:1}
+}
+</style>
+
+<div class="wrap">
+<header>
+  <p class="eyebrow">Biblical Hebrew orthography · eight plates</p>
+  <h1>One Lexeme at a Time</h1>
+  <p class="deck">Full spelling in the Hebrew Bible advances word by word, not by a corpus-wide clock.</p>
+  <p class="standfirst">
+    Hebrew was first written without vowels. Certain consonants later came to double as vowel
+    letters, so one word could stand short or long — <span class="n">DWD</span> beside
+    <span class="n">DWJD</span> for David. That such spellings grew commoner is not in dispute;
+    what follows from it is. <strong>These eight plates are the argument in the order it is
+    made</strong> — how large the effect of the individual word is, that the words are moving
+    rather than fixed, and what that costs the practice of dating a text by counting its vowel
+    letters. The material they rest on is described below.
+  </p>
+  <section class="material">
+    <div>
+      <h2>The material</h2>
+      <p>Most of what follows is measured on one closed set of words: the nouns and
+      adjectives of the <span class="word">qatōl</span> pattern — consonant, <i>qameṣ</i>,
+      consonant, <i>ḥolem</i>, consonant. <span class="word">gādôl</span> "great",
+      <span class="word">šālôm</span> "peace", <span class="word">kābôd</span> "weight",
+      <span class="word">ʾādôn</span> "lord".</p>
+      <p>The set earns its place by holding almost everything constant. Every word has the
+      same shape, so stress and syllable structure cannot be doing the work; the first vowel
+      can never take a vowel letter, so the whole question reduces to <b>one slot</b> — is
+      the <i>ō</i> written with a <i>waw</i>, or not? Plates 2 and 4–6 all count in that
+      slot. Plates 1, 7 and 8 widen out to test whether the pattern is special.</p>
+    </div>
+    <dl class="figs">
+      <div><dd>101</dd><dt>words of the pattern in the database, 100 of them attested in the Masoretic Text</dt></div>
+      <div><dd>4,288</dd><dt>occurrences in the Masoretic Text, one stem slot each</dt></div>
+      <div><dd>61.0%</dd><dt>of them written full</dt></div>
+      <div><dd>70</dd><dt>words attested three times or more — the base of plates 2 and 4</dt></div>
+      <div><dd>6,188</dd><dt>occurrences once the Samaritan Pentateuch and the scrolls are added</dt></div>
+      <div><dd>61,110</dd><dt>holem spellings corpus-wide, in 3,260 words, for comparison</dt></div>
+    </dl>
+  </section>
+
+  <div class="meta">
+    <span>Masoretic Text · Samaritan Pentateuch · 119 Dead Sea Scrolls</span>
+    <span>25 Aug 2026</span>
+  </div>
+</header>
+
+<div class="plates">
+
+<figure>
+  <div class="num">Pl. 1</div>
+  <div class="head">
+    <h2>Which word it is beats everything else about it</h2>
+    <p class="shows">How much each property of a word predicts whether its <i>ō</i> is written with
+    <i>waw</i>, scored as out-of-sample gain under folds grouped by chapter so a word repeated in
+    one passage cannot be learned and then graded on itself.</p>
+  </div>
+  <div class="mat"><img src="__PLATE1__" alt="Horizontal bars comparing predictive gain for lexeme, morphology, book group and part of speech, in the qatol pattern and across every holem."></div>
+  <div class="why">
+    <span class="tag">Why it matters</span>
+    <p>Handbooks describe what is left after the standardisation of Masoretic spelling as
+    inconsistent and without system — Cornill called Ezekiel's orthography <i>completely arbitrary
+    and irregular</i>. It is not. Identity of the word carries roughly three times the weight of
+    grammatical environment in the small pattern, and <b>twenty-four times</b> across the corpus.</p>
+    <p>The narrow sample was <b>understating</b> the effect, not flattering it: holding shape and
+    vowel slot constant also holds constant variation the word would otherwise absorb.</p>
+  </div>
+</figure>
+
+<figure>
+  <div class="num">Pl. 2</div>
+  <div class="head">
+    <h2>Words sit at the poles</h2>
+    <p class="shows">The <span class="n">70</span> words of the <i>qatōl</i> pattern attested three
+    times or more in the Masoretic Text, placed by the share of their occurrences written full.
+    Counted in the one slot of the pattern that can vary — the <i>ō</i> of the stem.</p>
+  </div>
+  <div class="mat"><img src="__PLATE2__" alt="Histogram of per-word plene rates, piled at zero and one with a flat middle."></div>
+  <div class="why">
+    <span class="tag">Why it matters</span>
+    <p>The distribution is not centred on a corpus rate; it is hollow. Over half these words are
+    written full almost every time, a smaller group almost never, and the middle is nearly empty.
+    Spelling is a property words <i>have</i>, not a rate texts <i>run at</i> — and a measure that
+    averages words together is measuring across the grain of its own material.</p>
+    <p>The same histogram over <b>every</b> variable holem in the Bible — 1,230 words rather than
+    70 — has the same shape but a shallower one: <span class="n">64%</span> outside the band there
+    against <span class="n">84%</span> here. The tightly defined pattern shows the effect most
+    clearly, which is why it is the one plotted.</p>
+    <div class="caveat">Only the stem vowel is counted. A <i>qatōl</i> noun in the plural carries a
+    <i>second</i> holem, in the ending <i>-ôt</i>, which is written full
+    <span class="n">81%</span> of the time against <span class="n">62%</span> for the stem — that
+    is a fact about a morphological ending, not about the word, and counting it would flatten the
+    very distinction this plate is drawn to show.</div>
+    <div class="caveat">Reported as a description, not as separate proof. A beta-binomial fitted to
+    the same counts predicts this shape almost exactly, so the pile-up adds nothing beyond the
+    over-dispersion the plate above already establishes.</div>
+  </div>
+</figure>
+
+<figure>
+  <div class="num">Pl. 3</div>
+  <div class="head">
+    <h2>David: a step, not a slope</h2>
+    <p class="shows">The name David through the books that use it, by the share written with the
+    <i>yod</i>. Books with at least three occurrences.</p>
+  </div>
+  <div class="mat"><img src="__PLATE3__" alt="Bar chart of the plene rate of the name David by book, showing complete separation between Samuel and Chronicles."></div>
+  <div class="why">
+    <span class="tag">Why it matters</span>
+    <p>One change, seen from beginning to end. Samuel writes the short form <span class="n">576</span>
+    times out of <span class="n">576</span>; Chronicles the long form <span class="n">261</span> out
+    of <span class="n">261</span>. <b>No book that has gone over ever reverts.</b> A model in which
+    each text has an overall rate of fullness cannot produce a step function; a change moving through
+    the lexicon can.</p>
+    <p>The counts are not ours alone — Tov's handbook and Andersen and Forbes' table give the same
+    figures from independent editions.</p>
+  </div>
+</figure>
+
+<figure>
+  <div class="num">Pl. 4</div>
+  <div class="head">
+    <h2>The phonological rule is real, and it is not the whole story</h2>
+    <p class="shows">Each of the <span class="n">70</span> hand-coded <i>qatōl</i> words, placed by
+    how often the Masoretic Text writes it full, and grouped by where its <i>ō</i> came from — the
+    distinction the literature itself offers as the explanation. Dot area is the word's frequency.</p>
+  </div>
+  <div class="mat"><img src="__PLATE4__" alt="Dot plot of per-word plene rates grouped by the historical origin of the vowel, showing the two groups clearly shifted apart but overlapping, with five exceptions named."></div>
+  <div class="why">
+    <span class="tag">Why it matters</span>
+    <p>Freedman stated the rival explanation as a rule: an <i>ō</i> descended from long <i>*ā</i>
+    "is regularly represented by <i>waw</i>, while <i>ō</i> &lt; <i>u</i> is never so represented."
+    If that were the whole account, the lexical effect in Plate 1 would be phonology wearing a
+    disguise.</p>
+    <p><b>The rule is real.</b> The groups separate — <span class="n">0.66</span> against
+    <span class="n">0.42</span> — and vowel history alone absorbs about half the variation between
+    words. Any lexical account that ignored it would be wrong.</p>
+    <p><b>It is not the whole story.</b> The groups overlap, and they overlap in both directions:
+    four words descend from <i>*ā</i> yet are written short — <i>ʾādôn</i> "lord" at
+    <span class="n">0.07</span>, <i>šālōš</i> "three" at <span class="n">0.10</span> — while three
+    descend from short <i>*u</i> yet are written full, <i>ʿārôm</i> and <i>māʿôz</i> among them. The
+    word "never" in the rule is falsified by the second group. Roughly a quarter of the variation
+    between words survives vowel history, word-formation class and semantic domain together.</p>
+    <div class="caveat">Word formation and vowel origin are largely one finding under two names
+    (Cramér's V = 0.65), so they are not shown as separate effects; semantic domain is much the
+    weakest of the three. The coding is in <span class="n">results/qatol_lexeme_coding.tsv</span>,
+    with a source column behind every hand-made judgement — and one known correction outstanding:
+    <i>ṭāhōr</i> is coded <i>*u</i>-short here, but Freedman lists it among the <i>ō</i>'s from
+    <i>*ā</i>, and he is probably right.</div>
+  </div>
+</figure>
+
+<figure>
+  <div class="num">Pl. 5</div>
+  <div class="head">
+    <h2>The witnesses agree about the order</h2>
+    <p class="shows">The <span class="n">16</span> words of the <i>qatōl</i> pattern attested in all
+    four groups, each named in transcription with its gloss. Each cell: does that group mostly write
+    that word full? The scrolls are split on Tov's classification, which is defined on scribal and
+    morphological features rather than on the spelling shown here.</p>
+  </div>
+  <div class="mat"><img src="__PLATE5__" alt="Matrix of words by witness family, orange at the top and blue below, with the transition falling at a different row in each column."></div>
+  <div class="why">
+    <span class="tag">Why it matters</span>
+    <p>A staircase, not a scatter. Each group is full in a <b>superset</b> of the words the more
+    conservative one is full in; they differ in how far down the list they have gone, not in which
+    words they have gone on. The turnover falls after six words in the Samaritan Pentateuch, after
+    four in the Masoretic Text and in the ordinary Qumran scrolls, and after one in the Qumran
+    scribal practice — four stages of one process, read off a single column each.</p>
+    <p>This is the observation that separates a change in progress from words simply frozen by
+    convention: frozen habits have no reason to agree on an order. It is also what a <b>scribal
+    school cannot explain</b>. Splitting the scrolls in two, as here, does not break the staircase —
+    it lengthens it, and raises the coefficient of reproducibility from
+    <span class="n">0.966</span> over three pooled families to <span class="n">0.979</span> over
+    four, against a permutation null of <span class="n">0.87</span>. Tested per manuscript, the
+    ordering holds inside the practice and outside it separately.</p>
+    <p>The paper's minimal pair sits in this plate. <b>ʾādôn</b> "lord" lies in the defective band
+    near the top; <b>šālôm</b> "peace" lies in the full band below. They share shape, frequency and
+    vowel history, and the Masoretic Text writes one full in <span class="n">95%</span> of cases and
+    the other in <span class="n">7%</span>.</p>
+    <div class="caveat">The transcriptions are dictionary citation forms, so several are shown with a
+    vowel letter the text itself often omits — <i>ʾādôn</i> is written with the <i>waw</i> in the
+    lexicon and without it in most of its occurrences. The cells, not the labels, report what the
+    manuscripts do.</div>
+  </div>
+</figure>
+
+<figure>
+  <div class="num">Pl. 6</div>
+  <div class="head">
+    <h2>Change runs one way</h2>
+    <p class="shows">Disagreements between witnesses on the same word in the same verse: how often a
+    <i>waw</i> is supplied against how often one is withheld. The Scrolls are broken into three
+    groups on Tov's classification — which is defined on scribal and morphological features, not on
+    the spelling measured here.</p>
+  </div>
+  <div class="mat"><img src="__PLATE6__" alt="Diverging bars showing supplied against withheld vowel letters for four comparisons, all leaning strongly to supplied."></div>
+  <div class="why">
+    <span class="tag">Why it matters</span>
+    <p>An overall-rate model predicts disagreement in <i>both</i> directions in proportion to the two
+    texts' levels. Diffusion predicts one direction, and one direction is what there is — most
+    sharply for David, where <span class="n">72</span> paired disagreements run short-to-full and
+    <b>none</b> the other way.</p>
+    <p><b>The split matters, and it is not what it first looks like.</b> The asymmetry is carried by
+    the Qumran scribal practice (<span class="n">84</span>:<span class="n">1</span>) and is not
+    significant among the other Qumran scrolls
+    (<span class="n">34</span>:<span class="n">23</span>, p&nbsp;=&nbsp;0.18). An obvious worry is
+    that the remainder is padded with proto-Masoretic manuscripts, which agree with the Masoretic
+    Text by definition — but it is not: those come from the other Judaean sites, contribute only
+    <span class="n">68</span> pairs, and agree <span class="n">95.6%</span> of the time, which is
+    itself what one expects of texts sitting at the Masoretic Text's own stage.</p>
+    <div class="caveat">So the pooled Scrolls figure should not be quoted as though every scroll
+    moved: most of the movement is in one scribal milieu, and in this material that milieu is three
+    quarters one manuscript, 1QIsaᵃ. What the school does <i>not</i> explain is the ordering in
+    Plate&nbsp;5, which holds inside it and outside it separately. The Samaritan comparison and
+    David are untouched — neither is a Qumran-practice text.</div>
+  </div>
+</figure>
+
+<figure>
+  <div class="num">Pl. 7</div>
+  <div class="head">
+    <h2>The books sort themselves — into a line, not two boxes</h2>
+    <p class="shows">Seventeen books placed by how they spell individual words. The conventional
+    Early/Late labels colour the points but played <b>no part</b> in positioning them.</p>
+  </div>
+  <div class="mat"><img src="__PLATE7__" alt="Two-dimensional ordination of seventeen biblical books, late books to the left, early to the right, arranged as a gradient rather than two clusters."></div>
+  <div class="why">
+    <span class="tag">Why it matters</span>
+    <p>This is the central result, and it cuts both ways. The grouping <i>is</i> recoverable without
+    being given — fifteen of seventeen books fall nearer their own stratum
+    (<span class="n">R = +0.55</span>) — which answers the standing objection that studies of this
+    kind merely recover a division they assumed.</p>
+    <p>But the books form a <b>continuum</b>. Let them cluster freely and the only book that
+    separates is Chronicles; Esther, Daniel, Ezra and Nehemiah sit among the early ones. That is what
+    a change spreading through a shared lexicon predicts, and what neither a clock nor a model of two
+    coexisting styles does.</p>
+  </div>
+</figure>
+
+<figure>
+  <div class="num">Pl. 8</div>
+  <div class="head">
+    <h2>One number per book cannot order the books</h2>
+    <p class="shows">The same seventeen books by an aggregate index — the share of words carrying an
+    internal vowel letter — with the conventional grouping shown afterwards.</p>
+  </div>
+  <div class="mat"><img src="__PLATE8__" alt="Bar chart of an aggregate spelling index by book, showing Late and Early books interleaved rather than separated."></div>
+  <div class="why">
+    <span class="tag">Why it matters</span>
+    <p>This is the cost of averaging. On one number per book the strata interleave: Esther, a Late
+    book, sits below Judges and 1 Samuel. Read the <i>same tokens</i> while keeping track of which
+    word each spelling belongs to, and all seventeen books order correctly.</p>
+    <p>So the claim is not that spelling carries no chronological information. It is that the
+    information lives in <b>which words</b> have turned over, and aggregation is precisely the step
+    that discards it.</p>
+    <div class="caveat">This index is our own operationalisation, not Andersen and Forbes'. Theirs
+    counts phonologically defined spelling <i>opportunities</i> — <span class="n">108,943</span> of
+    them — and reproducing it is unfinished work.</div>
+  </div>
+</figure>
+
+</div>
+
+<section class="close">
+  <h2>What the plates do not show</h2>
+  <ul>
+    <li><b>Nothing here dates a text.</b> The books are ordered against a conventional grouping;
+      that the grouping is chronological is not something internal evidence can establish.</li>
+    <li><b>Coherence is not chronology.</b> Chronicles, Ezra and Nehemiah plausibly share a
+      transmission history, and no spelling evidence separates a shared date from a shared scribal
+      tradition.</li>
+    <li><b>Every figure concerns the transmitted consonantal text</b> — the state of its
+      orthographic revision, not the spelling of any autograph.</li>
+    <li><b>The dating result leans on few words.</b> David alone carries about two thirds of it, and
+      roughly ten words carry the rest. Diffusion predicts that concentration, but it bounds how far
+      the result generalises.</li>
+    <li><b>The lexical claim is not new.</b> James Barr set it out in 1989 and named David and
+      Esther as his examples. What is new is the measurement, the evidence that the words are moving
+      rather than merely fixed, and a positive dating result where he reached only a negative one.</li>
+  </ul>
+  <p class="colophon">
+    Plates 1–2 from the Masoretic vocalisation of BHSA, 61,110 spelling opportunities in 3,260 words.
+    Plate 4 from the hand-coded lexeme table. Plates 3, 5 and 6 from verse-matched pairs across the Masoretic Text, the Samaritan Pentateuch and 119
+    scrolls, with reconstructed readings filtered by position. Plates 7–8 from a per-word spelling
+    profile of seventeen books. The figures in plates 5 and 7 and the counts in plates 3 and 6 are
+    re-derived independently of the code that first produced them.
+  </p>
+</section>
+</div>

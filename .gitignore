@@ -1,0 +1,31 @@
+# Allowlist: everything is ignored unless it is named here. This folder also holds
+# the manuscript, the book PDFs, the talk and the reviewer's correspondence,
+# none of which belong in a public repository.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/requirements.txt
+
+# data
+!/nouns_adjectives_incl_no_variation.csv
+!/matres_mt.csv
+!/coding_scheme_step3.md
+!/books/
+/books/*
+!/books/qsp_scrolls.txt
+
+# code and output
+!/src/
+!/results/
+!/figures/
+
+# inside src/: scripts that edit the manuscript or write to the reviewer
+/src/paper_edits/
+/src/step3_coding/build_review_round2.js
+/src/md_to_docx.py
+
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+~$*

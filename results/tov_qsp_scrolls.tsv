@@ -1,0 +1,45 @@
+# Tov, Textual Criticism of the Hebrew Bible, 3rd rev. ed., book p. 104
+# (PDF p. 161 of books/TovTextual Criticism of the Hebrew Bible.pdf):
+# the 28 biblical texts written in the Qumran scribal practice, plus the
+# tefillin Tov lists with them. certainty '?' is Tov's own; clearest_12 marks
+# the texts in which the features are 'most clearly visible'. Tov's caution:
+# the list is 'not all equally convincing'. Transcribed by hand from the page;
+# found_on_page records whether a normalized form is findable in its text layer.
+# Produced by src/step6_extract_tov_qsp.py -- do not edit by hand.
+siglum	kind	certainty	clearest_12	found_on_page	note
+1QDeut^a	biblical		1	1	
+1QIsa^a	biblical		1	1	scribe B especially; scribes A and B are two separate units
+2QExod^b	biblical	?	0	1	
+2QNum^b	biblical	?	0	1	
+2QDeut^c	biblical	?	0	1	
+2QJer	biblical		1	1	
+4QExod^b	biblical		0	1	
+4QExod^j	biblical	?	0	0	
+4QNum^b	biblical		1	1	
+4QDeut^j	biblical		0	0	
+4QDeut^k1	biblical		0	0	
+4QDeut^k2	biblical		1	1	
+4QDeut^m	biblical		1	1	
+4QRP^a	biblical		0	1	= 4Q158
+4QRP^b	biblical		0	0	= 4Q364
+4QRP^c	biblical		0	0	= 4Q365
+4QSam^c	biblical		1	1	
+4QIsa^c	biblical		0	1	
+4QXII^c	biblical		1	0	
+4QXII^e	biblical		0	0	
+4QXII^g	biblical		0	0	
+4QPs^o	biblical	?	0	0	
+4QLam	biblical		0	1	
+4QQoh^a	biblical		0	1	
+11QPs^a	biblical		0	1	
+11QPs^b	biblical		0	0	
+11QPs^c	biblical	?	0	0	
+11QPs^d	biblical	?	0	0	
+4QPhyl A	tefillin		1	1	
+4QPhyl B	tefillin		1	0	
+4QPhyl G-I	tefillin		0	0	
+4QPhyl J-K	tefillin		1	0	
+4QPhyl L-N	tefillin		1	0	
+4QPhyl O	tefillin		0	0	
+4QPhyl P	tefillin		0	0	
+4QPhyl Q	tefillin		0	0	

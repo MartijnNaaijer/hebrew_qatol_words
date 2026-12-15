@@ -1,0 +1,110 @@
+# BHSA 2021 lex-node features for the 102 qatol (xaxox) nouns and adjectives.
+# Retrieved via the bhsa MCP server: search on the voc_lex regex recorded in
+# qatol_xaxox_lexemes_bhsa.txt, then get_node_features for lex/voc_lex/root/gloss/sp/freq_lex.
+# `root` is BHSA's own root feature, which its documentation flags as unreliable
+# (marked with a warning in list_features); "-" means BHSA supplies no root.
+# It is used here only as the mechanical first pass of the word-formation coding,
+# and every value is to be confirmed against a lexicon before it is relied on.
+lex	voc_lex	root	sp	freq_lex	gloss
+MQWM/	M@QOWM	QWM	subs	401	place
+M>WR/	M@>OWR	-	subs	19	lamp
+GDWL/	G.@DOWL	GDL	adjv	526	great
+QVN/	Q@VON	QVN	adjv	54	small
+<RWM/	<@ROWM	<RM	adjv	16	naked
+GXWN/	G.@XOWN	GXN	subs	2	belly
+<WN/	<@WON	-	subs	231	sin
+>XWT/	>@XOWT	>XH	subs	114	sister
+CLC/	C@LOC	CLC	subs	602	three
+VHR/	V@HOR	VHR	adjv	96	pure
+LCWN/	L@COWN	LCN	subs	117	tongue
+>TWN/	>@TOWN	>TN	subs	34	she-ass
+YPWN/	Y@POWN	YPN	subs	152	north
+CLWM/	C@LOWM	CLM	subs	237	peace
+HMWN/	H@MOWN	HMH	subs	84	commotion
+>DWN/	>@DOWN	>DN	subs	335	lord
+QRWB/	Q@ROWB	QRB	adjv	76	near
+RXWQ/	R@XOWQ	RXQ	adjv	85	remote
+<FWR/	<@FOWR	-	subs	16	a ten
+>DM=/	>@DOM	>DM	adjv	9	red
+NQD=/	N@QOD	NQD	adjv	9	speckled
+<QD/	<@QOD	<QD	adjv	7	twisted
+KBWD/	K.@BOWD	-	subs	200	weight
+BRD=/	B.@ROD	BRD	adjv	4	speckled
+>SWN/	>@SOWN	>SH	subs	5	accident
+MLWN/	M@LOWN	LWN	subs	8	sleeping place
+JGWN/	J@GOWN	JGH	subs	14	grief
+MZWN/	M@ZOWN	ZWN	subs	2	food
+RYWN/	R@YOWN	RYH	subs	56	pleasure
+>XWR/	>@XOWR	-	subs	41	back(wards)
+<RB=/	<@ROB	<RB	subs	9	swarm
+MRR/	M@ROR	MRR	adjv	5	bitter
+G>WN/	G.@>OWN	G>H	subs	49	height
+XRWN/	X@ROWN	XRH	subs	41	anger
+MKWN/	M@KOWN	KWN	subs	17	site
+QDWC/	Q@DOWC	QDC	adjv	116	holy
+JTWM/	J@TOWM	JTM	subs	42	orphan
+MQWR/	M@QOWR	QWR	subs	18	well
+<MQ=/	<@MOQ	<MQ	adjv	17	deep
+YHB/	Y@HOB	YHB	adjv	3	gleaming
+CXR=/	C@XOR	CXR	adjv	6	black
+<BWT/	<@BOWT	<BT	adjv	4	branchy
+MBW>/	M@BOW>	-	subs	23	entrance
+ZDWN/	Z@DOWN	ZJD	subs	11	insolence
+MYWR=/	M@YOWR	-	subs	24	siege
+M<WN/	M@<OWN	<WN	subs	19	dwelling
+MYWQ/	M@YOWQ	-	subs	6	stress
+<NG/	<@NOG	<NG	adjv	3	dainty
+DRWM/	D.@ROWM	DRR	subs	17	south
+YXR/	Y@XOR	YXR	adjv	1	yellowish red
+MRWM/	M@ROWM	RWM	subs	54	high place
+M<WZ/	M@<OWZ	-	subs	35	fort
+MTWQ/	M@TOWQ	MTQ	adjv	12	sweet
+XZWN/	X@ZOWN	XZH	subs	35	vision
+MNWR/	M@NOWR	-	subs	4	weaver's beam
+MDWN/	M@DOWN	DJN	subs	13	contention
+MNWS/	M@NOWS	-	subs	8	refuge
+<GL=/	<@GOL	<GL	adjv	6	round
+M<WG/	M@<OWG	-	subs	2	venue
+XMWY=/	X@MOWY	-	subs	1	oppressor
+XSN/	X@SON	XSN	adjv	2	strong
+GRWN/	G.@ROWN	GRH	subs	8	throat
+C>WN/	C@>OWN	C>H	subs	17	roar
+MFWF/	M@FOWF	-	subs	17	joy
+RZWN/	R@ZOWN	RZH	subs	3	emaciation
+FFWN/	F@FOWN	FWF	subs	22	rejoicing
+FRQ=/	F@ROQ	FRQ	adjv	2	bright red
+CTT/	C@TOT	-	subs	1	<uncertain>
+QLWN/	Q@LOWN	QLH	subs	17	dishonour
+YJWN/	Y@JOWN	YJH	subs	2	waterless country
+LYWN/	L@YOWN	LJY	subs	3	boasting
+MGWR/	M@GOWR	-	subs	8	horror
+<QB==/	<@QOB	-	subs	3	something knobby
+BGWD/	B.@GOWD	BGD	adjv	2	treacherous
+BXWN/	B.@XOWN	BXN	subs	1	examiner
+<CWQ/	<@COWQ	<CQ	subs	1	oppressor
+JGWR/	J@GOWR	JGR	adjv	2	fearing
+MZWR/	M@ZOWR	-	subs	3	ulcer
+MXWL/	M@XOWL	-	subs	6	round dance
+>MWN=/	>@MOWN	>MN	subs	2	fondling
+XGWR/	X@GOWR	XGR	adjv	1	girded
+MCWV/	M@COWV	-	subs	2	oar
+<CWT/	<@COWT	<CT	adjv	1	wrought
+MZWR=/	M@ZOWR	-	subs	1	<uncertain>
+XMWT/	X@MOWT	-	subs	11	mother-in-law
+>JM/	>@JOM	>JM	adjv	3	frightful
+M<WR/	M@<OWR	-	subs	1	nakedness
+>MY=/	>@MOY	>MY	adjv	2	piebald
+C>WN=/	C@>OWN	<check>	subs	1	waste
+MNWD/	M@NOWD	-	subs	1	head-shaking
+MXWZ/	M@XOWZ	-	subs	1	shipyard
+JQWV/	J@QOWV	-	subs	1	<uncertain>
+RVB/	R@VOB	RVB	adjv	1	sapful
+NKWN/	N@KOWN	NKH	subs	1	push
+MYWD/	M@YOWD	-	subs	4	net
+<RWD/	<@ROWD	-	subs	1	wild ass
+JRWQ/	J@ROWQ	-	subs	1	green plants
+RZWN=/	R@ZOWN	RZN	subs	1	<official>
+MNWN/	M@NOWN	MNH	subs	1	<uncertain>
+KRWZ/	K.@ROWZ	-	subs	1	herald
+MZWN/	M@ZOWN	-	subs	2	food
+>SP=/	>@SOP	-	subs	3	store

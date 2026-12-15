@@ -1,0 +1,154 @@
+1. step 4 reproduced (lexeme + chapter): Former Prophets +1.934, Rest +2.734, Core LBH +3.173
+   core LBH vs Pentateuch +3.223 (sd 0.156)
+2a. CV log-loss additive 0.2630, + lexeme x book group 0.2524, gain +0.0106
+2b. variance components with lexeme x group: lexeme 3.51, lexeme-in-group 0.56, chapter 1.04 (without it: lexeme 3.62, chapter 1.09)
+    book-group means with it: Former Prophets +1.73, Rest +2.88, Core LBH +2.81
+3. 22 lexemes with >= 5 tokens in the Pentateuch and in the rest of the MT
+           tr  size_P  mean_P  size_R  mean_R  shift  bare_P  bare_R    p
+lex                                                                      
+<MQ=/   ʿāmōq    7.00    0.00   10.00    0.00   0.00    0.00    0.00 1.00
+<WN/    ʿāwōn   42.00    0.00  188.00    0.02   0.02    0.00    0.04 1.00
+QVN/    qāṭōn   17.00    0.00   37.00    0.00   0.00    0.00    0.00 1.00
+CLC/    šālōš  183.00    0.02  417.00    0.13   0.11    0.07    0.22 0.00
+>DWN/   ʾādôn   92.00    0.02  242.00    0.09   0.07    0.50    1.00 0.05
+LCWN/   lāšôn    6.00    0.17  111.00    0.91   0.74    1.00    0.98 0.00
+RXWQ/   rāḥôq   12.00    0.17   73.00    0.82   0.66    0.14    0.90 0.00
+>XWT/   ʾāḥôt   47.00    0.32   58.00    0.72   0.40    1.00    1.00 0.00
+QRWB/   qārôb   19.00    0.37   57.00    0.77   0.40    0.55    0.94 0.00
+QDWC/   qādôš   36.00    0.42   79.00    0.80   0.38    0.58    0.90 0.00
+GDWL/   gādôl  102.00    0.42  421.00    0.84   0.42    0.65    0.99 0.00
+RYWN/   rāṣôn   11.00    0.45   45.00    0.96   0.50    1.00    1.00 0.00
+YPWN/   ṣāpôn   16.00    0.50  136.00    0.99   0.49    1.00    0.99 0.00
+>TWN/   ʾātôn   18.00    0.56   16.00    0.19  -0.37    1.00    1.00 0.04
+KBWD/   kābôd   24.00    0.71  176.00    0.97   0.26    0.94    0.98 0.00
+VHR/    ṭāhōr   69.00    0.78   26.00    0.85   0.06    0.89    0.95 0.58
+XRWN/   ḥārôn    5.00    0.80   36.00    1.00   0.20    1.00    1.00 0.12
+<FWR/   ʿāśôr    6.00    0.83   10.00    1.00   0.17    0.83    1.00 0.38
+MQWM/   māqôm  133.00    0.92  268.00    0.88  -0.03    0.99    1.00 0.39
+CLWM/   šālôm   26.00    0.92  211.00    0.95   0.02    0.96    0.96 0.64
+JTWM/   yātôm   13.00    0.92   29.00    0.90  -0.03    1.00    1.00 1.00
+MYWR=/  māṣôr    5.00    1.00   19.00    1.00   0.00    1.00    1.00 1.00
+   significant (Fisher p < .05): 11 fuller outside the Pentateuch, 1 fuller inside it: ʾātôn
+   at the same end in both (both >= .8 or both <= .2): 11: ʿāśôr, ʿāmōq, ʿāwōn, ʾādôn, šālōš, šālôm, yātôm, māqôm, māṣôr, qāṭōn, ḥārôn
+   sign over words: 16 up, 3 down, binomial p 0.0044
+   SP: 22 of these words have >= 5 MT-SP pairs. Spearman between the Pentateuch->rest-of-MT shift and the MT->SP shift: rho +0.59, p 0.00368
+           tr  mean_P  mean_R  shift  pairs   mt   sp  sp_shift
+lex                                                            
+>TWN/   ʾātôn    0.56    0.19  -0.37     17 0.59 0.59      0.00
+MQWM/   māqôm    0.92    0.88  -0.03    133 0.92 1.00      0.08
+JTWM/   yātôm    0.92    0.90  -0.03     13 0.92 1.00      0.08
+<MQ=/   ʿāmōq    0.00    0.00   0.00      7 0.00 0.00      0.00
+MYWR=/  māṣôr    1.00    1.00   0.00      5 1.00 1.00      0.00
+QVN/    qāṭōn    0.00    0.00   0.00     17 0.00 0.00      0.00
+<WN/    ʿāwōn    0.00    0.02   0.02     42 0.00 0.00      0.00
+CLWM/   šālôm    0.92    0.95   0.02     26 0.92 0.96      0.04
+VHR/    ṭāhōr    0.78    0.85   0.06     68 0.78 0.82      0.04
+>DWN/   ʾādôn    0.02    0.09   0.07     90 0.02 0.04      0.02
+CLC/    šālōš    0.02    0.13   0.11    182 0.02 0.00     -0.02
+<FWR/   ʿāśôr    0.83    1.00   0.17      5 0.80 1.00      0.20
+XRWN/   ḥārôn    0.80    1.00   0.20      5 0.80 1.00      0.20
+KBWD/   kābôd    0.71    0.97   0.26     24 0.71 1.00      0.29
+QDWC/   qādôš    0.42    0.80   0.38     35 0.40 0.80      0.40
+QRWB/   qārôb    0.37    0.77   0.40     17 0.41 0.94      0.53
+>XWT/   ʾāḥôt    0.32    0.72   0.40     42 0.36 0.98      0.62
+GDWL/   gādôl    0.42    0.84   0.42    102 0.42 0.58      0.16
+YPWN/   ṣāpôn    0.50    0.99   0.49     16 0.50 1.00      0.50
+RYWN/   rāṣôn    0.45    0.96   0.50     11 0.45 1.00      0.55
+RXWQ/   rāḥôq    0.17    0.82   0.66     12 0.17 0.42      0.25
+LCWN/   lāšôn    0.17    0.91   0.74      6 0.17 0.17      0.00
+   words that move >= 0.20 both in the MT outside the Pentateuch and in the SP: 7 of 22: ʾāḥôt, kābôd, qādôš, qārôb, rāḥôq, rāṣôn, ṣāpôn
+3b. form-standardised shift: 14 words >= +0.10, 0 <= -0.10; vs MT->SP shift rho +0.63, p 0.00159
+           tr  mean_P  mean_R  shift  std_shift
+lex                                            
+<MQ=/   ʿāmōq    0.00    0.00   0.00       0.00
+MYWR=/  māṣôr    1.00    1.00   0.00       0.00
+QVN/    qāṭōn    0.00    0.00   0.00       0.00
+<WN/    ʿāwōn    0.00    0.02   0.02       0.03
+CLWM/   šālôm    0.92    0.95   0.02       0.03
+>DWN/   ʾādôn    0.02    0.09   0.07       0.04
+MQWM/   māqôm    0.92    0.88  -0.03       0.05
+JTWM/   yātôm    0.92    0.90  -0.03       0.07
+CLC/    šālōš    0.02    0.13   0.11       0.10
+VHR/    ṭāhōr    0.78    0.85   0.06       0.12
+<FWR/   ʿāśôr    0.83    1.00   0.17       0.17
+XRWN/   ḥārôn    0.80    1.00   0.20       0.20
+>TWN/   ʾātôn    0.56    0.19  -0.37       0.24
+KBWD/   kābôd    0.71    0.97   0.26       0.26
+QDWC/   qādôš    0.42    0.80   0.38       0.32
+QRWB/   qārôb    0.37    0.77   0.40       0.38
+>XWT/   ʾāḥôt    0.32    0.72   0.40       0.40
+GDWL/   gādôl    0.42    0.84   0.42       0.42
+YPWN/   ṣāpôn    0.50    0.99   0.49       0.48
+RYWN/   rāṣôn    0.45    0.96   0.50       0.50
+RXWQ/   rāḥôq    0.17    0.82   0.66       0.64
+LCWN/   lāšôn    0.17    0.91   0.74       0.74
+   ṣāpôn: bare P 8/8 R 91/92; hloc P 0/8 R 43/44
+   ʾāḥôt: bare P 11/11 R 14/14; prs P 4/36 R 28/44
+   rāṣôn: bare P 5/5 R 22/22; prs P 0/6 R 21/23
+   lāšôn: bare P 1/1 R 50/51; nme P 0/0 R 0/3; prs P 0/5 R 51/57
+   kābôd: bare P 16/17 R 118/121; prs P 1/7 R 52/55
+   gādôl: bare P 39/60 R 242/245; nme P 4/42 R 107/170; prs P 0/0 R 4/6
+   ʾātôn: bare P 10/10 R 1/1; nme P 0/3 R 2/15; prs P 0/5 R 0/0
+4. core LBH vs Former Prophets, lexeme + chapter controlled: +1.16 [0.84, 1.48]
+   words with >= 5 in both: 15; fuller in LBH 7, fuller in FP 5, equal 3
+   qādôš 0.80->0.57, ʾādôn 0.02->0.00, gādôl 0.88->0.86, māqôm 0.88->0.86, šālôm 0.95->0.94, qāṭōn 0.00->0.00, kābôd 1.00->1.00, hāmôn 1.00->1.00, ṣāpôn 0.97->1.00, rāḥôq 0.85->0.89, ʿāwōn 0.06->0.11, qārôb 0.60->0.67, lāšôn 0.75->0.86, ʾāḥôt 0.67->0.80, šālōš 0.01->0.25
+   without Chronicles: +0.40
+5. leave one book out, core LBH vs Pentateuch: Genesis +3.13, Exodus +2.96, Leviticus +3.20, Numbers +3.14, Deuteronomy +3.32, Esther +3.31, Daniel +3.30, Ezra +3.33, Nehemiah +3.32, Chronicles +2.75
+   range +2.75 .. +3.33
+   without Chronicles: +2.75 [2.32, 3.18]
+6. book SD 1.24, lexeme 3.56, chapter 0.89
+   raw: LBH books below the fullest Pentateuch book: 2 of 5 (Ezra, Nehemiah)
+   adj: LBH books below the fullest Pentateuch book: 0 of 5 (none)
+   raw vs adjusted rank correlation over 36 books: rho 0.72
+                         group    n  raw   adj  adj_sd
+bookm                                                 
+Exodus              Pentateuch  183 0.39 -2.60    0.26
+Leviticus           Pentateuch  139 0.47 -2.15    0.27
+Genesis             Pentateuch  318 0.32 -1.99    0.22
+Numbers             Pentateuch  175 0.33 -1.88    0.30
+Deuteronomy         Pentateuch  161 0.60 -1.80    0.24
+Ezra                  Core LBH   47 0.26 -1.00    0.53
+Judges         Former Prophets   96 0.44 -0.58    0.37
+Song_of_songs             Rest   16 0.44 -0.48    0.63
+Kings          Former Prophets  304 0.46 -0.43    0.25
+Obadiah                   Rest    7 0.71 -0.33    0.95
+Proverbs                  Rest  129 0.81 -0.29    0.36
+Job                       Rest  127 0.62 -0.24    0.30
+Jeremiah                  Rest  324 0.78 -0.19    0.24
+Samuel         Former Prophets  342 0.44 -0.11    0.22
+Daniel                Core LBH   80 0.69 -0.06    0.40
+Zechariah                 Rest   63 0.63 -0.01    0.46
+Joshua         Former Prophets  104 0.69  0.10    0.34
+Amos                      Rest   27 0.37  0.17    0.77
+Nahum                     Rest   15 0.87  0.20    0.88
+Nehemiah              Core LBH   74 0.53  0.21    0.37
+Habakkuk                  Rest   15 0.87  0.38    0.83
+Lamentations              Rest   21 0.67  0.43    0.87
+Micah                     Rest   17 0.82  0.49    0.80
+Psalms                    Rest  355 0.80  0.62    0.23
+Ezekiel                   Rest  322 0.74  0.62    0.25
+Haggai                    Rest   11 1.00  0.63    1.00
+Hosea                     Rest   34 0.59  0.67    0.65
+Joel                      Rest   12 1.00  0.69    0.97
+Zephaniah                 Rest   13 0.92  0.75    0.97
+Ecclesiastes              Rest   34 0.91  0.93    0.68
+Isaiah                    Rest  354 0.83  0.94    0.26
+Ruth                      Rest   16 0.94  1.22    0.80
+Malachi                   Rest   17 0.88  1.35    0.87
+Chronicles            Core LBH  277 0.65  1.52    0.22
+Jonah                     Rest   18 0.78  1.55    0.69
+Esther                Core LBH   41 0.80  2.00    0.59
+   'Rest' spans raw 0.37-1.00, adjusted -0.48 to +1.55
+7. Pentateuch -> rest shift by word class, bare vs affixed (lexeme + chapter controlled)
+   adjectives (22 words)        965 tokens,   7 lexemes: bare +2.91 [2.44, 3.39], affixed +2.74 [2.46, 3.03]
+   nouns (22 words)            2589 tokens,  15 lexemes: bare +1.74 [1.42, 2.07], affixed +2.98 [2.74, 3.23]
+   nouns, *a high (22 words)   2028 tokens,   8 lexemes: bare +1.61 [1.25, 1.97], affixed +2.45 [2.19, 2.71]
+   adjectives (all)            1066 tokens,  29 lexemes: bare +2.80 [2.38, 3.21], affixed +2.62 [2.35, 2.90]
+   nouns (all)                 3222 tokens,  71 lexemes: bare +2.01 [1.71, 2.31], affixed +2.90 [2.67, 3.13]
+   kābôd, lāšôn, māqôm, šālôm, šālōš, ʾādôn, ʾātôn, ʾāḥôt
+   bare adjectives in the Pentateuch: 184 of 185 absolute. Absolute only: shift +3.75 [3.15, 4.35]
+   absolute bare, Pentateuch -> rest: ʿāmōq 0/7 -> 0/3; gādôl 39/59 -> 240/241; qādôš 15/26 -> 24/27; qārôb 6/11 -> 33/35; qāṭōn 0/17 -> 0/36; rāḥôq 1/7 -> 43/48; ṭāhōr 51/57 -> 17/17
+   kābôd affixed: Pentateuch 1/7, rest 52/55
+   lāšôn affixed: Pentateuch 0/5, rest 51/60
+   ʾāḥôt affixed: Pentateuch 4/36, rest 28/44
+   rāṣôn affixed: Pentateuch 0/6, rest 21/23

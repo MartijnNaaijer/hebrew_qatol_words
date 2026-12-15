@@ -1,0 +1,89 @@
+# Andersen-Forbes, *Spelling in the Hebrew Bible* (Biblica et Orientalia 41,
+# Rome 1986), Table 7.1a-c: the seventy-six text portions.
+#
+# `opps` is A-F'S OWN count of spelling opportunities in the portion, and is
+# the validation target for any reimplementation of their method (grand total
+# 108,943). `contents` is their prose description, rejoined
+# across line wraps; read it, several portions carry real exclusions (portion 68
+# is 'Ezra less 4:8-6:18', the Aramaic). Its ligatures are repaired by a
+# heuristic (the PDF font garbles them) so treat it as descriptive, not exact;
+# `boundaries` and `opps` are clean.
+#
+# Extracted mechanically by step6_extract_af_portions.py. Do not hand-edit.
+portion	boundaries	opps	contents
+1	GE 1–17	1554	Creation → circumcision covenant
+2	GE 18–28	1362	Hebron visit → Jacob at Bethel
+3	GE 29–38	1419	Jacob at Paddan-aram → Tamar
+4	GE 39–50	1928	most of Joseph cycle
+5	EX 1–11	1207	Moses’ beginnings → plagues
+6	EX 12–24	1550	Passover → covenant
+7	EX 25–31	1418	P cultic laws
+8	EX 32–40	1489	restoration of covenant → end
+9	LE 1–16	1881	worship → rite of atonement
+10	LE 17–27	1520	Holiness Code plus appendix
+11	NU 1–10:10	1682	sojourn at Sinai [P]
+12	NU 10:11–22:1	1549	Sinai-Paran → Kadesh-Moab
+13	NU 22:2–36	2144	Balaam story → end
+14	DE 1–7	1359	God’s acts → conquest of Canaan
+15	DE 8–16:17	1213	past lessons → yearly pilgrimages
+16	DE 16:18–27	1315	oﬃcials’ duties → Shechem ceremony
+17	DE 28–34	1295	blessings and cursings → Moses’ death
+18	JS 1–12	1818	conquest of western Palestine
+19	JS 13–24	1722	division of land → end
+20	JD 1–9	1541	Canaan invasion → story of Abimelech
+21	JD 10–21	1608	tale of Tola → end
+22	1S 1–12	1453	Samuel’s birth → his farewell
+23	1S 13–20	1366	independence war → Jonathan
+24	1S 21–31	1427	Saul & David at war → Gilboa battle
+25	2S 1–12	1561	David at Hebron → Nathan’s rebuke
+26	2S 13–24	1938	David’s court problems → end CONTENTS
+27	1K 1–7	1707	David’s last days → building of temple
+28	1K 8–14	1386	temple dedication → 5 story of Rehoboam
+29	1K 15–22	1221	North-South wars → Jehoshaphat
+30	2K 1–8	1062	Elisha narratives
+31	2K 9–17	1599	Jehu’s revolution → fall of North
+32	2K 18–25	1289	Assyrian period → end
+33	IS 1–12	1231	superscription → thanksgiving
+34	IS 13–27	1379	doom of Babylon → last trumpet
+35	IS 28–39	1358	lesson for dissolute → end, 1st Isaiah
+36	IS 40–55	1833	Second Isaiah
+37	IS 56–66	1150	Third Isaiah
+38	JE 1–10	1533	superscription → prayer
+39	JE 11–23:8	1552	Jeremiah’s life → Judah’s king
+40	JE 23:9–32	1611	prophets → purchase of ﬁeld
+41	JE 33–44	1604	restoration → Jeremiah in Egypt
+42	JE 45–52	1543	oracles against nations, appendix
+43	EZ 1–13	1650	superscription → against prophets
+44	EZ 14–24	1900	idolators → Jerusalem’s fall
+45	EZ 25–32	1242	oracles against foreign nations
+46	EZ 33–39	1200	restoration of Israel
+47	EZ 40–48	1588	restored community
+48	HO/JL	1269	Hosea and Joel
+49	AM/OB/MI	1541	Amos, Obadiah, Micah
+50	NA/HB/ZP	877	Nahum, Habakkuk, Zephaniah
+51	HG/ZC/ML	1653	Haggai, Zechariah, Malachi CONTENTS
+52	PS 1–41	2169	Book I
+53	PS 42–72	1785	Book II
+54	PS 73–89	1276	Book III
+55	PS 90–106	1042	Book IV
+56	PS 107–119	1119	Book Va
+57	PS 120–150	1172	Book Vb
+58	JB 1–21	1632	prose prolog → 2nd cycle
+59	JB 22–42	1678	3rd cycle → prose epilog
+60	PR 1–15	1460	title → Solomon’s wisdom, I
+61	PR 16–31	1489	Solomon’s wisdom, II → end
+62	JN/RU	674	Jonah & Ruth
+63	SS	624	Song of Songs
+64	QO	922	Qohelet
+65	LA	694	Lamentations
+66	ES	1014	Esther
+67	DA	965	Daniel less 2:4–7:28
+68	ER	1065	Ezra less 4:8–6:18; 7:12–26
+69	NE 1–8	1246	Jerusalem → reading of law
+70	NE 9–13	1171	marriage reform → end
+71	1C 1–9	1629	genealogies
+72	1C 10–20	1453	end of Saul → David’s victory
+73	1C 21–29	1342	census → David’s farewell
+74	2C 1–9	1379	reign of Solomon
+75	2C 10–25	1853	reign of Rehoboam → Amaziah
+76	2C 26–36	1793	Uzziah → last kings of Judah 7.5 Reduction to smaller sets of portions When the data do not allow seventy-six portions, we combine portions to produce sets of thirty, ten, and ﬁve. This choice of set sizes was determined by the requirements of the three-dimensional models used in Chapter 9. The reduced sets of portions are shown in Table 7.2a, b.
