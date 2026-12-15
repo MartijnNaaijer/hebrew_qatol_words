@@ -54,6 +54,8 @@ produce are in `results/`.
 
 ## Sources
 
+<a href="https://CACCHT.github.io"><img src="assets/caccht-logo.png" alt="CACCHT logo" width="72"></a>
+
 - MT: BHSA 2021, Eep Talstra Centre for Bible and Computer, https://github.com/ETCBC/bhsa
 - SP and DSS: datasets of [CACCHT](https://CACCHT.github.io) (Creating Annotated Corpora of
   Classical Hebrew Texts), both CC BY-NC 4.0

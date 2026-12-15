@@ -21,6 +21,9 @@
 !/results/
 !/figures/
 
+# images used in the README
+!/assets/
+
 # inside src/: scripts that edit the manuscript or write to the reviewer
 /src/paper_edits/
 /src/step3_coding/build_review_round2.js
