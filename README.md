@@ -60,3 +60,13 @@ produce are in `results/`.
 - Semantic domains in `results/qatol_lexeme_coding.tsv`: UBS Dictionary of Biblical Hebrew
   v0.9.2, © United Bible Societies 2023, adapted from the *Semantic Dictionary of Biblical
   Hebrew* © 2000–2023 United Bible Societies, CC BY-SA 4.0
+
+## Licence
+
+© 2026 Martijn Naaijer and Martin Ehrensvärd. Licensed under
+[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) (see `LICENSE`): you may
+share and adapt this material for non-commercial purposes, with attribution.
+
+This covers our own work. Material from the sources listed above stays under its own terms;
+in particular, the semantic domains (the `sdbh_*` and `domain_code` columns of
+`results/qatol_lexeme_coding.tsv`) are CC BY-SA 4.0.
