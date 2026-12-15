@@ -55,8 +55,10 @@ produce are in `results/`.
 ## Sources
 
 - MT: BHSA 2021, Eep Talstra Centre for Bible and Computer, https://github.com/ETCBC/bhsa
-- SP: https://github.com/DT-UCPH/sp (CC BY-NC 4.0)
-- DSS: https://github.com/ETCBC/dss, based on Martin Abegg's transcriptions
+- SP and DSS: datasets of [CACCHT](https://CACCHT.github.io) (Creating Annotated Corpora of
+  Classical Hebrew Texts), both CC BY-NC 4.0
+  - SP: https://github.com/DT-UCPH/sp, text provided by the Samaritanus project, Halle
+  - DSS: https://github.com/ETCBC/dss, based on Martin Abegg's transcriptions
 - Semantic domains in `results/qatol_lexeme_coding.tsv`: UBS Dictionary of Biblical Hebrew
   v0.9.2, © United Bible Societies 2023, adapted from the *Semantic Dictionary of Biblical
   Hebrew* © 2000–2023 United Bible Societies, CC BY-SA 4.0
