@@ -86,9 +86,10 @@ The code expects them in `~/github/etcbc/`. In a Bash shell (on Windows: Git Bas
     git -C ~/github/etcbc/bhsa sparse-checkout set tf/2021
 
 Not included: the books that `src/step6_extract_*.py` read (copyright), the UBS dictionary
-files (see `src/step3_coding/README.md` for the download) and the original sheet of the external
-specialist who reviewed the coding of the *ō* ("the reviewer" in the code), which
-`src/step3_coding/apply_review.py` needs. The tables these scripts produce are in `results/`.
+files (see `src/step3_coding/README.md` for the download) and the original sheet with Martin
+Ehrensvärd's review of the coding of the *ō*, which `src/step3_coding/apply_review.py` needs. The
+code speaks of "the reviewer" and in some places of an "external review"; the review was done by
+one of the authors. The tables these scripts produce are in `results/`.
 
 ## Sources
 
