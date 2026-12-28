@@ -19,6 +19,15 @@ Scrolls (DSS), and the spelling of the name David (דוד / דויד).
 | `results/` | derived tables and the paper's figures; `results/README.md` says what made each |
 | `figures/` | figures of the exploratory notebook, and Table 1 |
 
+Both CSV files were made with the preprocessing pipeline of
+[hebrew_spelling_variation](https://github.com/MartijnNaaijer/hebrew_spelling_variation),
+which reads the Text-Fabric corpora listed under Sources. They are exact copies of the files
+`data/nouns_adjectives_incl_no_variation.csv` at commit
+[554810f](https://github.com/MartijnNaaijer/hebrew_spelling_variation/tree/554810f2437cde68506783b0ad266132c2db02e9)
+and `data/matres_mt.csv` at commit
+[cae9801](https://github.com/MartijnNaaijer/hebrew_spelling_variation/tree/cae98014e4e8846f84e788a6f5cf9d838f6c44e0).
+Later versions there differ slightly, among other things because they use a newer SP dataset.
+
 Both CSV files are **tab-separated**. Read them with
 `pd.read_csv(path, sep="\t", dtype=str, keep_default_na=False)`: empty strings and `-` are
 meaningful values.
@@ -27,12 +36,27 @@ meaningful values.
 
 | section | code |
 |---|---|
-| 5.1 Exploration of the MT | `src/qatol_spelling_MT_exploratory.ipynb`, `src/make_table_top10.py`, `src/make_paper_fig_lexeme_rates.py`, `src/make_paper_fig_lexeme_hist.py` |
+| 5.1 Exploration of the MT | `src/qatol_spelling_MT_exploratory.ipynb`, `src/make_table_top10.py`, `src/make_paper_fig_lexeme_rates.py`, `src/make_paper_fig_lexeme_hist.py`, `src/make_paper_fig_frequency.py` |
 | 5.2 What predicts the spelling | `src/step4_inference_checks.ipynb` |
 | 5.3 What kind of word uses the waw? | `src/step3c_reviewed_coding.ipynb`, `src/step3_coding/` |
 | 5.4 The Pentateuch and the rest of the MT | `src/make_paper_fig_bookgroups.py` |
 | 5.5 and 5.6 The witnesses and their shared order | `src/qatol_spelling_witnesses.ipynb`, `src/make_paper_figs_witnesses.py`, `src/step6c_qsp_grouping.ipynb` |
 | 5.7 David | `src/david_spelling_MT_DSS.ipynb`, `src/make_paper_fig_david.py` |
+| 4 Methodology: effect of wider priors | `src/check_priors.py` (output: `results/prior_check_numbers.txt`) |
+
+| figure | file | made by |
+|---|---|---|
+| Table 1 | `figures/table_top10_lexemes.png`, `.csv` | `src/make_table_top10.py` |
+| 1 | `results/figures/paper_fig_lexeme_rates.png` | `src/make_paper_fig_lexeme_rates.py` |
+| 2 | `results/figures/paper_fig_lexeme_hist.png` | `src/make_paper_fig_lexeme_hist.py` |
+| 3 | `results/figures/paper_fig_frequency.png` | `src/make_paper_fig_frequency.py` |
+| 4 | `results/figures/paper_fig_predictor_ranking.png` | `src/step4_inference_checks.ipynb` |
+| 5 | `results/figures/paper_fig_o_origin.png` | `src/step3c_reviewed_coding.ipynb` |
+| 6 | `results/figures/paper_fig_bookgroup_movers_mt.png` | `src/make_paper_fig_bookgroups.py` |
+| 7 | `results/figures/paper_fig_books_adjusted_only.png` | `src/make_paper_fig_bookgroups.py` |
+| 8 | `results/figures/paper_fig_movers.png` | `src/make_paper_figs_witnesses.py` |
+| 9 | `results/figures/paper_fig_scale.png` | `src/make_paper_figs_witnesses.py` |
+| 10 | `results/figures/paper_fig_david.png` | `src/make_paper_fig_david.py` |
 
 The other notebooks (steps 3b, 5, 5b and 6b) are further analyses that the paper does not
 rely on. The text in some notebooks quotes numbers from before the last change to the data
@@ -43,14 +67,28 @@ selection; their stored output is current.
     python -m pip install -r requirements.txt
     python src/make_paper_fig_lexeme_rates.py
 
-The David notebook reads the Text-Fabric corpus `etcbc/dss` 1.9 from
-`~/github/etcbc/dss/tf/1.9`, and `src/vocalization.py` and some of `src/step3_coding/` read
-BHSA 2021 from `~/github/etcbc/bhsa/tf/2021`.
+The code was run with Python 3.12. Most scripts finish within two minutes. The mixed models take
+longer: `src/step4_inference_checks.ipynb`, `src/make_paper_fig_bookgroups.py`,
+`src/step3c_reviewed_coding.ipynb` and `src/check_priors.py` need about 4 to 10 minutes each.
+
+Two corpora have to be downloaded for part of the code (together about 400 MB):
+
+- **DSS 1.9**, for section 5.7 (`src/david_spelling_MT_DSS.ipynb`, `src/make_paper_fig_david.py`);
+- **BHSA 2021**, for section 5.4 (`src/make_paper_fig_bookgroups.py`), for a cross-check in the
+  David notebook, and for `src/vocalization.py`, the notebooks of step 3b and some of
+  `src/step3_coding/`.
+
+The code expects them in `~/github/etcbc/`. In a Bash shell (on Windows: Git Bash):
+
+    git clone --depth 1 --filter=blob:none --sparse https://github.com/ETCBC/dss ~/github/etcbc/dss
+    git -C ~/github/etcbc/dss sparse-checkout set tf/1.9
+    git clone --depth 1 --filter=blob:none --sparse https://github.com/ETCBC/bhsa ~/github/etcbc/bhsa
+    git -C ~/github/etcbc/bhsa sparse-checkout set tf/2021
 
 Not included: the books that `src/step6_extract_*.py` read (copyright), the UBS dictionary
-files (see `src/step3_coding/README.md` for the download) and the external reviewer's
-original sheet, which `src/step3_coding/apply_review.py` needs. The tables these scripts
-produce are in `results/`.
+files (see `src/step3_coding/README.md` for the download) and the original sheet of the external
+specialist who reviewed the coding of the *ō* ("the reviewer" in the code), which
+`src/step3_coding/apply_review.py` needs. The tables these scripts produce are in `results/`.
 
 ## Sources
 
@@ -64,6 +102,11 @@ produce are in `results/`.
 - Semantic domains in `results/qatol_lexeme_coding.tsv`: UBS Dictionary of Biblical Hebrew
   v0.9.2, © United Bible Societies 2023, adapted from the *Semantic Dictionary of Biblical
   Hebrew* © 2000–2023 United Bible Societies, CC BY-SA 4.0
+
+## Citation
+
+Please cite the paper: Martijn Naaijer and Martin Ehrensvärd, "One Lexeme at a Time: Rethinking
+Full Spelling as Lexical Diffusion" (in preparation), with the address of this repository.
 
 ## Licence
 

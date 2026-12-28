@@ -1,6 +1,26 @@
 # src/
 
-All the analysis code. Ordered as the roadmap in `../CLAUDE.md` orders it.
+All the analysis code. `../README.md` says which file is behind which section and figure of the
+paper. The notebooks are numbered by the step of the project they belong to. Some comments refer to
+`CLAUDE.md`, the project's working log, or to drafts in `paper/`; these are not published.
+
+## The paper's figures and checks
+
+| file | makes |
+|---|---|
+| `make_table_top10.py` | Table 1 |
+| `make_paper_fig_lexeme_rates.py` | Figure 1 |
+| `make_paper_fig_lexeme_hist.py` | Figure 2 |
+| `make_paper_fig_frequency.py` | Figure 3 |
+| `make_paper_fig_bookgroups.py` | Figures 6 and 7, and the numbers of section 5.4 |
+| `make_paper_figs_witnesses.py` | Figures 8 and 9, and the checks of sections 5.5 and 5.6 |
+| `make_paper_fig_david.py` | Figure 10 |
+| `check_priors.py` | the mixed models with wider priors (Methodology) |
+| `qatol_set.py` | defines the lexeme set and the rule for restored letters; imported by the others |
+
+Figure 4 is made by `step4_inference_checks.ipynb`, Figure 5 by `step3c_reviewed_coding.ipynb`.
+
+## Notebooks and other scripts
 
 | file | step |
 |---|---|
@@ -18,7 +38,6 @@ All the analysis code. Ordered as the roadmap in `../CLAUDE.md` orders it.
 | `vocalization.py` | 6 — **Masoretic vocalisation from BHSA**, one row per vowel; run it directly to self-test |
 | `verify_headline_numbers.py` | — **independent re-derivation of the load-bearing figures**; run it directly, every check asserts |
 | `make_plates.py` + `plates_template.html` | — the eight-plate figure summary; regenerates `results/figures/` and the page |
-| `md_to_docx.py` | — **Markdown → `.docx`**, since there is no pandoc here. `python src/md_to_docx.py <in.md> [out.docx]`. Handles headings, pipe tables, lists and inline markup, and gives each Hebrew stretch its own RTL run with a pointed font |
 | `step6_extract_af_portions.py` | 6 — Andersen–Forbes' Table 7.1 out of the PDF |
 | `step6_extract_tov_qsp.py` | 6 — Tov's Qumran-scribal-practice scroll list |
 | `step6c_qsp_grouping.ipynb` | 6c — is the shared order a scribal school? |
@@ -37,10 +56,10 @@ The data (`matres_mt.csv`, `nouns_adjectives_incl_no_variation.csv`) and
   way the cell lands in the same place, and re-running it is harmless.
 - **Scripts** derive the root from `__file__` and ignore the working directory.
 
-Run everything with the `hebrew_spelling` interpreter:
+Run everything with an environment that has the packages of `../requirements.txt`, for example:
 
 ```bash
-"C:/Users/geitb/anaconda3/envs/hebrew_spelling/python.exe" src/spelling_index.py
+python src/spelling_index.py
 ```
 
 ## *qatōl*-only rebuilds (22 Oct 2026)
@@ -49,5 +68,4 @@ Run everything with the `hebrew_spelling` interpreter:
 `step5_dating_models_qatol`, `step5b_which_words_carry_it_qatol`,
 `step6b_label_free_alignment_qatol` and `step6c_qsp_grouping_qatol` rerun those
 steps on the *qatōl* nouns/adjectives with the step-1 holem-slot outcome. The
-originals are unchanged. Results: CLAUDE.md, "Findings so far (*qatōl*-only
-rebuilds)".
+originals are unchanged. The paper does not rely on these notebooks.

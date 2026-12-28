@@ -1,0 +1,9 @@
+Produced by src/check_priors.py. Do not edit.
+
+Prior SDs: vcp = log SD of the random effects, fe = fixed effects (default: 1 and 2).
+
+vcp  fe   late books vs Pentateuch (log-odds)      origin  formation     domain  all three  unexplained
+  1   2   +3.22 [2.92, 3.53]                        0.465      0.496      0.142      0.678        0.322
+  1   5   +3.42 [3.11, 3.73]                        0.438      0.473      0.156      0.664        0.336
+  1  10   +3.45 [3.14, 3.76]                        0.429      0.465      0.154      0.660        0.340
+  2   5   +3.43 [3.12, 3.75]                        0.443      0.478      0.157      0.668        0.332
