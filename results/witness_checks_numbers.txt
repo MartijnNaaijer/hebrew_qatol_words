@@ -8,6 +8,32 @@ A1. Implicational scale inside each vowel-origin class (four groups, step 2's
     orig_strict a_shift  : 14 lexemes, 48 cells, 1 errors, CR 0.979, null mean 0.919, null >= CR in 50/2000 (p = 0.025)
     orig_strict u_short  : 14 lexemes, 27 cells, 0 errors, CR 1.000, null mean 0.941, null >= CR in 211/2000 (p = 0.106)
 
+A1b. The same test with a few words left out
+    orig        a_shift  without adon, awon, shalosh : 38 lexemes, 94 cells, 2 errors, CR 0.979, null mean 0.984, p = 0.851
+    orig        u_short  without qarob               : 17 lexemes, 30 cells, 0 errors, CR 1.000, null mean 0.937, p = 0.081
+    orig: *a words mostly defective in at least one group (8 of 41):
+w4      MT  QSP   SP  other
+lex                        
+ʿāwōn  0.0  1.0  0.0    0.0
+ʾādôn  0.0  1.0  0.0    0.0
+ʾātôn  0.0  NaN  1.0    NaN
+ʾāḥôr  1.0  1.0  0.0    NaN
+šālōš  0.0  1.0  0.0    0.0
+lāšôn  1.0  1.0  0.0    1.0
+māʾôr  1.0  NaN  1.0    0.0
+rāḥôq  1.0  1.0  0.0    1.0
+    orig: *u words with a cell in >= 2 groups: 9 of 18
+    orig_strict a_shift  without adon, awon, shalosh : 12 lexemes, 40 cells, 1 errors, CR 0.975, null mean 0.984, p = 1.000
+    orig_strict u_short  without qarob               : 13 lexemes, 23 cells, 0 errors, CR 1.000, null mean 0.961, p = 0.273
+    orig_strict: *a words mostly defective in at least one group (4 of 14):
+w4      MT  QSP   SP  other
+lex                        
+ʾādôn  0.0  1.0  0.0    0.0
+ʾātôn  0.0  NaN  1.0    NaN
+šālōš  0.0  1.0  0.0    0.0
+lāšôn  1.0  1.0  0.0    1.0
+    orig_strict: *u words with a cell in >= 2 groups: 7 of 14
+
 A2. Paired MT -> witness, by vowel origin (reviewed coding)
                  pairs  added  dropped   MT  witness
 grp   orig                                          
@@ -119,3 +145,8 @@ D. Maters in the qamets slot (excluded from the base): where they are
    4Q56    Isaiah 19:10  CTT/   CWTTJH   mater W
    4Q70    Jeremiah 22:3  <CWQ/  <WCWQ    mater W
    SP      Genesis 49:11  >TWN/  >JTNW    mater J
+
+E. Chances: added / pairs where the MT lacks the waw; dropped / pairs where the MT has it
+   SP   : added 147/570 (25.8%), dropped 19/391 (4.9%); drops expected if the two spelled each word independently at their own rates: 46.2
+   QSP  : added 84/98 (85.7%), dropped 1/347 (0.3%); drops expected if the two spelled each word independently at their own rates: 1.9
+   other: added 38/152 (25.0%), dropped 24/290 (8.3%); drops expected if the two spelled each word independently at their own rates: 40.8

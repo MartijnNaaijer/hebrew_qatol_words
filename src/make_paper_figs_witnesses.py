@@ -195,6 +195,31 @@ for col, cls in [("orig", "a_shift"), ("orig", "u_short"), ("orig", "uncertain")
     say(f"    {col:11s} {cls:9s}: {len(Mc)} lexemes, {totc} cells, {errc} errors, CR {crc:.3f}, "
         f"null mean {nl.mean():.3f}, null >= CR in {ge}/2000 (p = {(ge + 1) / 2001:.3f})")
 
+# Added 28 Dec 2026: how much the within-class scale owes to a few words. The trio
+# are the frequent defective *a words; qarob is *u by the authors' decision, so the
+# strict *u class is not purely "graded high by the reviewer".
+say("")
+say("A1b. The same test with a few words left out")
+TRIO, QAROB = [">DWN/", "<WN/", "CLC/"], ["QRWB/"]
+SB = {}
+for col in ["orig", "orig_strict"]:
+    for cls, drop, nm in [("a_shift", TRIO, "without adon, awon, shalosh"), ("u_short", QAROB, "without qarob")]:
+        assert set(drop) <= set(d4.lex)
+        Mc, Nc, Bc = scale_matrix(d4[(d4[col] == cls) & ~d4.lex.isin(drop)], "w4")
+        crc, errc, totc = guttman(Bc)
+        r_ = np.random.default_rng(11)
+        nl = np.array([guttman(permute_columns(Bc, r_))[0] for _ in range(2000)])
+        ge = int((nl >= crc).sum())
+        SB[(col, cls)] = (len(Mc), totc, errc, round((ge + 1) / 2001, 3))
+        say(f"    {col:11s} {cls:8s} {nm:28s}: {len(Mc)} lexemes, {totc} cells, {errc} errors, "
+            f"CR {crc:.3f}, null mean {nl.mean():.3f}, p = {(ge + 1) / 2001:.3f}")
+    Mc, Nc, Bc = scale_matrix(d4[d4[col] == "a_shift"], "w4")
+    low = Bc[(Bc == 0).any(axis=1)]
+    say(f"    {col}: *a words mostly defective in at least one group ({len(low)} of {len(Bc)}):")
+    say(low.rename(index=cod.translit).to_string())
+    Mc, Nc, Bc = scale_matrix(d4[d4[col] == "u_short"], "w4")
+    say(f"    {col}: *u words with a cell in >= 2 groups: {int((Bc.notna().sum(axis=1) >= 2).sum())} of {len(Bc)}")
+
 P_ = pd.concat([
     mt_dss.assign(grp=np.where(mt_dss.qsp, "QSP", "other"))
           .rename(columns={"plene_DSS": "plene_W", "scroll_DSS": "scroll_W"}),
@@ -264,6 +289,19 @@ qm = raw[raw.lex.isin(set(LEX.lex)) & (raw.type == "first") & (raw.has_vowel_let
 for _, r in qm.iterrows():
     say(f"   {r.scroll:7s} {r.book} {r.chapter}:{r.verse}  {r.lex:6s} {r.g_cons:8s} mater {r.vowel_letter}")
 
+# Added 28 Dec 2026: how many chances each direction of change had.
+say("")
+say("E. Chances: added / pairs where the MT lacks the waw; dropped / pairs where the MT has it")
+CH = {}
+for g in ["SP", "QSP", "other"]:
+    s_ = P_[P_.grp == g]
+    n0, n1 = int((s_.plene_MT == 0).sum()), int((s_.plene_MT == 1).sum())
+    ex = sum(k.plene_MT.sum() * (1 - k.plene_W.mean()) for _, k in s_.groupby("lex"))
+    CH[g] = (int(s_.up.sum()), n0, int(s_.dn.sum()), n1)
+    say(f"   {g:5s}: added {CH[g][0]}/{n0} ({CH[g][0]/n0:.1%}), dropped {CH[g][2]}/{n1} ({CH[g][2]/n1:.1%}); "
+        f"drops expected if the two spelled each word independently at their own rates: {ex:.1f}")
+assert CH == {"SP": (147, 570, 19, 391), "QSP": (84, 98, 1, 347), "other": (38, 152, 24, 290)}
+
 open("results/witness_checks_numbers.txt", "w", encoding="utf-8").write(
     "Produced by src/make_paper_figs_witnesses.py (checks added 9 Dec 2026). Do not edit.\n\n"
     + "\n".join(OUT) + "\n")
@@ -271,6 +309,9 @@ assert {k: v[1:] for k, v in SC.items()} == {
     ("orig", "a_shift"): (106, 2, 0.981, 0.942, 75), ("orig", "u_short"): (34, 0, 1.0, 0.929, 57),
     ("orig", "uncertain"): (26, 0, 1.0, 0.928, 129), ("orig_strict", "a_shift"): (48, 1, 0.979, 0.919, 50),
     ("orig_strict", "u_short"): (27, 0, 1.0, 0.941, 211)}
+assert {k: v[3] for k, v in SB.items()} == {
+    ("orig", "a_shift"): 0.851, ("orig", "u_short"): 0.081,
+    ("orig_strict", "a_shift"): 1.0, ("orig_strict", "u_short"): 0.273}
 assert SIGN == {("QSP", "lexemes"): (17, 0, 0), ("QSP", "scrolls"): (19, 0, 0),
                 ("SP", "lexemes"): (21, 3, 0), ("other", "lexemes"): (10, 8, 2),
                 ("other", "scrolls"): (21, 11, 0)}

@@ -29,6 +29,14 @@ assert (len(pairs), b01, b10) == (88, 72, 0)
 sam = dav[dav.book.isin(["1_Samuel", "2_Samuel"])]; chr_ = dav[dav.book.isin(["1_Chronicles", "2_Chronicles"])]
 assert (len(sam), int(sam.plene.sum()), len(chr_), int(chr_.plene.sum())) == (576, 0, 261, 261)
 
+# ---- chances in each direction (28 Dec 2026) --------------------------------
+# The MT has the yod in only 3 of the 88 pairs, so "72 against 0" cannot show
+# that the change never reverses; it shows only that the scrolls are fuller.
+n1_ = int((pairs.mt == 1).sum()); n0_ = len(pairs) - n1_
+print(f"chances: yod added {b01}/{n0_}; dropped {b10}/{n1_}; "
+      f"drops expected if independent {n1_ * (1 - pairs.dss.mean()):.2f}")
+assert (n0_, n1_) == (85, 3)
+
 # ---- pairing split by Qumran scribal practice -------------------------------
 ns = {}; exec(open("books/qsp_scrolls.txt", encoding="utf-8").read(), ns)
 QSP = set(ns["QSP_SCROLLS"])
