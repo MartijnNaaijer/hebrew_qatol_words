@@ -8,7 +8,7 @@ normal, SD 2 for the fixed effects (fe_p) and SD 1 for the log SD of the random 
   - share of the variance between lexemes explained by the origin of the o, by word
     formation, by semantic domain and by all three (section 5.3).
 The default setting must reproduce the paper's numbers (asserted).
-Output: results/prior_check_numbers.txt. Takes a few minutes.
+Output: results/prior_check_numbers.txt. Takes less than a minute.
 """
 import os
 import warnings

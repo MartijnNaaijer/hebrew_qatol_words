@@ -68,8 +68,8 @@ selection; their stored output is current.
     python src/make_paper_fig_lexeme_rates.py
 
 The code was run with Python 3.12. Most scripts finish within two minutes. The mixed models take
-longer: `src/step4_inference_checks.ipynb`, `src/make_paper_fig_bookgroups.py`,
-`src/step3c_reviewed_coding.ipynb` and `src/check_priors.py` need about 4 to 10 minutes each.
+longer: `src/step4_inference_checks.ipynb`, `src/make_paper_fig_bookgroups.py` and
+`src/step3c_reviewed_coding.ipynb` need about 4 to 10 minutes each.
 
 Two corpora have to be downloaded for part of the code (together about 400 MB):
 
